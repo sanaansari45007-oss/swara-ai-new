@@ -1,0 +1,6 @@
+{
+  "name": "Swara AI Storyteller",
+  "description": "Upload a chapter PDF and get a focused 10-minute revision with summary points, verified line-by-line explanations, and audio narration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API", "TTS"]
+}
